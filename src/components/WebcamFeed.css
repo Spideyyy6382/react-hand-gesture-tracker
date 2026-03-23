@@ -1,0 +1,24 @@
+.webcam-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+.webcam-video,
+.webcam-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.webcam-video {
+  transform: scaleX(-1);
+}
+
+.webcam-canvas {
+  pointer-events: none;
+}
